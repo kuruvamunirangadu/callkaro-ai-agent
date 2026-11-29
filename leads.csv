@@ -1,0 +1,4 @@
+lead_id,customer_name,phone_number,city,gender,budget
+LEAD001,Rahul,9876543210,Gurgaon,Male,
+LEAD002,,9876543211,,,
+LEAD003,Priya,9876543212,Bangalore,Female,15000
